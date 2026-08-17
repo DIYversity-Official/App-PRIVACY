@@ -3,6 +3,7 @@
 **시행일 / Effective date:** 2026-08-17
 **적용 대상 / Applies to:** DIYversity 모바일 앱 (Android `kr.co.diyversity.ledcontrol`, iOS `kr.co.diyversity.ledcontrol`)
 **운영자 / Operator:** DIYversity — biz@diyversity.co.kr
+**공개 URL / Public URL:** https://github.com/DIYversity-Official/App-PRIVACY/blob/main/PRIVACY.md
 
 ---
 
