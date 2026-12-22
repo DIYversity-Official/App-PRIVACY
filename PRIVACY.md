@@ -1,6 +1,6 @@
 # DIYversity 앱 개인정보 처리방침 / Privacy Policy
 
-**시행일 / Effective date:** 2026-08-17
+**시행일 / Effective date:** 2026-12-23
 **적용 대상 / Applies to:** DIYversity 모바일 앱 (Android `kr.co.diyversity.ledcontrol`, iOS `kr.co.diyversity.ledcontrol`)
 **운영자 / Operator:** DIYversity — biz@diyversity.co.kr
 **공개 URL / Public URL:** https://github.com/DIYversity-Official/App-PRIVACY/blob/main/PRIVACY.md
@@ -27,6 +27,12 @@ DIYversity 앱은 **개인정보를 수집하지 않습니다.** 계정도, 서�
 앱은 같은 Wi-Fi 에 있는 DIYversity 제어기를 찾기 위해 **로컬 네트워크(mDNS/Bonjour, 서비스 타입 `_diyversity._tcp`)** 를 사용하고, 찾은 제어기와 **사설 네트워크 안에서 HTTP/WebSocket** 으로 통신합니다. 이 통신은 사용자의 공유기 밖으로 나가지 않습니다. 앱은 제어기 이외의 다른 기기를 조회하거나 그 정보를 수집하지 않습니다.
 
 iOS 에서는 처음 실행 시 "로컬 네트워크" 접근 권한을 요청합니다. 거부하면 자동 탐색은 동작하지 않지만, IP 주소를 직접 입력해 제어기를 추가할 수 있습니다.
+
+### 2-1. 새 기기 추가와 주변 Wi-Fi
+아직 Wi-Fi 에 연결하지 않은 제어기를 추가할 때, 앱은 이름이 `DIYversity-` 로 시작하는 제어기 자체 Wi-Fi 를 찾아 사용자가 고른 제어기에 잠깐 직접 연결합니다. 사용자가 "새 기기 추가"를 열었을 때만 동작합니다.
+
+- **Android**: 주변 Wi-Fi 목록을 읽으려면 Android 가 "주변 기기"와 "위치" 권한을 요구합니다. 앱은 이 권한을 제어기의 Wi-Fi 이름을 찾는 데만 쓰고, 사용자의 위치를 알아내지 않으며, 주변 Wi-Fi 목록이나 위치 정보를 저장하거나 외부로 보내지 않습니다. 권한을 거부해도 IP 주소를 직접 입력해 제어기를 추가할 수 있습니다.
+- **iOS**: 시스템이 제공하는 기기 선택 창을 사용하며 위치 권한을 요청하지 않습니다.
 
 ### 3. 외부 서버와의 통신
 
@@ -74,6 +80,12 @@ This information is deleted together with the app. On Android it may be included
 To find DIYversity controllers on the same Wi-Fi, the app uses the **local network (mDNS/Bonjour, service type `_diyversity._tcp`)** and talks to the controllers it finds over **HTTP/WebSocket inside your private network**. This traffic never leaves your router. The app does not enumerate or collect information about any other device.
 
 On iOS the app asks for "Local Network" access on first launch. If you decline, automatic discovery will not work, but you can still add a controller by typing its IP address.
+
+### 2-1. Adding a new device and nearby Wi-Fi
+To add a controller that is not on your Wi-Fi yet, the app looks for the controller's own Wi-Fi (names starting with `DIYversity-`) and briefly connects directly to the one you pick. This happens only when you open "Add device".
+
+- **Android**: Android requires the "Nearby devices" and "Location" permissions to read the list of nearby Wi-Fi networks. The app uses them only to find the Wi-Fi names of controllers. It does not determine your location, and it does not store the nearby Wi-Fi list or location data or send them anywhere. If you decline, you can still add a controller by typing its IP address.
+- **iOS**: The app uses the device picker provided by the system and does not request the location permission.
 
 ### 3. Communication with external servers
 
